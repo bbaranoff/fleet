@@ -1,0 +1,15 @@
+Source: osmo-banc-fleet
+Section: net
+Priority: optional
+Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/bbaranoff/fleet
+Rules-Requires-Root: no
+
+Package: osmo-banc-fleet
+Architecture: all
+Depends: ${misc:Depends}, bash
+Description: GSM bench module fleet: more phones on the network
+ A logical module of the GSM bench, taken out of osmo-operator. Its files are
+ installed as they are into /opt/GSM/fleet.
